@@ -66,7 +66,7 @@ Current Status.....
 
 | Project | Description | Stars |
 |--------|-------------|-------|
-| [**Isolated Malware Analysis Laboratory**](https://github.com/Akh1l74/Isolated-Malware-Analysis-Home-Lab) | Fully isolated malware analysis laboratory built using Oracle VirtualBox, pfSense, FLARE-VM, and REMnux with comprehensive deployment, firewall configuration, validation, and security documentation. | ⭐ New |
+| [**Isolated Malware Analysis Laboratory**](https://github.com/Akh1l74/Isolated-Malware-Analysis-Lab) | Fully isolated malware analysis laboratory built using Oracle VirtualBox, pfSense, FLARE-VM, and REMnux with comprehensive deployment, firewall configuration, validation, and security documentation. | ⭐ New |
 
 </div>
 
